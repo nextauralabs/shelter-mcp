@@ -1,5 +1,7 @@
 # Shelter MCP Server
 
+[![nextauralabs/shelter-mcp MCP server](https://glama.ai/mcp/servers/nextauralabs/shelter-mcp/badges/score.svg)](https://glama.ai/mcp/servers/nextauralabs/shelter-mcp)
+
 Connect Claude, Codex, Cursor, and other MCP-compatible agents to scoped financial context from your own [Shelter](https://shelter.money) account.
 
 The server is read-only. It can retrieve forecasts, runway, alerts, opportunities, and affordability guidance, but it cannot move money or access Plaid credentials.
