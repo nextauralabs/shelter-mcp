@@ -3,7 +3,7 @@ import { createEnvClient, type ShelterApiClient } from './client.js';
 import { registerTools } from './tools/index.js';
 import { registerPrompts } from './prompts/index.js';
 
-export const SERVER_VERSION = '1.1.0';
+export const SERVER_VERSION = '1.1.1';
 
 export interface ShelterMcpServerOptions {
   /** API client for this server. Defaults to the SHELTER_API_KEY environment client. */
